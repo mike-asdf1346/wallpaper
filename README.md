@@ -1,4 +1,9 @@
-# wallpaper-storage
-Placing some wallpaper I use here.   
-沒事會放一些 wallpaper 給我的 arch   
-[Linux-wallpaper](./Linux-Wallpaper)
+# Linux Wallpaper
+Organizing some wallpaper I use here.   
+沒事會整理一些 wallpaper  
+
+## Linux Wallpapers:   
+- [Linux-wallpaper](./Linux-Wallpaper)
+
+##  Bocchi the Rock!
+- [Bocchi-the-Rock](./Bocchi-the-Rock!)
