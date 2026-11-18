@@ -1,5 +1,5 @@
 # Linux Wallpaper
-Organizing some wallpaper I use here.   
+Organizing some wallpapers I use here.   
 沒事會整理一些 wallpaper  
 
 ## Linux Wallpapers:   
