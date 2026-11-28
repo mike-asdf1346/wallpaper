@@ -4,7 +4,7 @@ import 用
 沒事會整理一些 wallpaper  
 
 ## Arch Linux Minimal:
-- [Minimal-Arch-Wallpaper]()
+- [Minimal-Arch-Wallpaper](./Minimal-Arch-Wallpaper/)
 
 ## Linux Wallpapers:   
 - [Linux-wallpaper](./Linux-Wallpaper)
