@@ -1,6 +1,6 @@
 ![new-movie](./Bocchi-the-Rock!/movie.png)
 # Linux Wallpaper
-import 用   
+個人用途   
 沒事會整理一些 wallpaper  
 
 ## Arch Linux Minimal:
