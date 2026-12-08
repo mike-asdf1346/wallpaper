@@ -1,4 +1,5 @@
 ![new-movie](./Bocchi-the-Rock!/movie.png)
+<div stlye="text-align: center">2027年公布!!</div>
 # Linux Wallpaper
 個人用途   
 沒事會整理一些 wallpaper  
